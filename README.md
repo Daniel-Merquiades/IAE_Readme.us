@@ -49,7 +49,7 @@ The project includes **Sala Além do Futuro** (“Room Beyond the Future”), a 
 
 ## Project technical documentation
 
-[Open the PDF document (in Portuguese)](./Project_school/Documentacao_Tecnica_IAE_.pdf)
+[Open the PDF document](https://github.com/Daniel-Merquiades/IAE_Readme.us/blob/main/Technical_Documentation_IAE_EN.pdf)
 
 
 ##  Features
